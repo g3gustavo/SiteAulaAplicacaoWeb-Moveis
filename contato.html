@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Configurações básicas de codificação e responsividade -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    
+    <!-- Importação de estilos externos e fontes -->
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Cabeçalho com navegação principal -->
+<header>
+    <nav class="menu">
+        <ul>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <li><a href="portfolio.html">Portfólio</a></li>
+            <!-- Link ativo identifica a página atual no menu -->
+            <li><a href="contato.html" class="ativo">Contato</a></li>
+        </ul>
+        <!-- Botão para alternar entre tema claro e escuro -->
+        <button id="temaBtn">Tema</button>
+    </nav>
+</header>  
+
+<!-- Conteúdo principal da página -->
+<main>
+
+    <!-- Seção de introdução/título -->
+    <section>
+        <h1>Contato</h1>
+        <p>Preencha o formulário abaixo para entrar em contato.</p>
+    </section>
+
+    <!-- Seção do formulário de contato -->
+    <section>
+        <form id="formContato">
+
+            <!-- Campo: Nome -->
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome"><br><br>
+
+            <!-- Campo: E-mail -->
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+
+            <!-- Campo: Mensagem -->
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea id="mensagem" name="mensagem"></textarea><br><br>
+
+            <!-- Botão de envio -->
+            <button type="submit">Enviar</button>
+
+        </form>
+    </section>
+
+</main>
+
+<!-- Rodapé com informações de copyright -->
+<footer>
+    <p>© 2026 - Gustavo Ermelino</p>
+</footer>
+
+<!-- Importação do arquivo JavaScript (deve vir ao final para não travar o carregamento do HTML) -->
+<!-- Script para lidar com o envio do formulário e tema claro escuro -->
+<script src="script.js"></script>
+
+</body>
+</html>

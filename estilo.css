@@ -1,0 +1,236 @@
+/* ==========================================================================
+   1. RESET & ESTILOS GLOBAIS
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background-color: #e3e3e3; /* Corrigido de a#e3e3e3 para #e3e3e3 */
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #ffffff;
+}
+
+a:hover {
+    color: #00e6dc;
+}
+
+/* ==========================================================================
+   2. ESTRUTURA DE LAYOUT (HEADER, NAV, MAIN, FOOTER)
+   ========================================================================== */
+
+header {
+    background-color: #88a4d6;
+    width: 100%;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu li {
+    margin: 10px 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.menu a.ativo {
+    border-bottom: 3px solid #00e6dc;
+    padding-bottom: 5px;
+}
+
+a:hover {
+
+    color: #00e6dc;
+
+}
+
+main {
+    margin-top: 70px;
+    padding: 20px;
+}
+
+section {
+    background-color: rgba(0, 0, 0, 0.5);
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+section ul {
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #88a4d6;
+    color: white;
+}
+
+/* Botão de alternância de tema */
+#temaBtn {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    padding: 5px 10px;
+    cursor: pointer;
+    background-color: #00e6dc;
+    border: none;
+}
+
+/* ==========================================================================
+   3. TEMA ESCURO (DARK MODE)
+   ========================================================================== */
+
+.dark {
+    background-color: #222;
+    color: #fff;
+}
+
+.dark section {
+    background-color: #333;
+}
+
+.dark header, 
+.dark footer {
+    background-color: #000028;
+}
+
+.dark .card {
+    color: #fff;
+}
+
+.dark .card::before,
+.dark section[class$="-bg"]::before {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+/* ==========================================================================
+   4. COMPONENTES ESPECÍFICOS (CARDS E SEÇÕES)
+   ========================================================================== */
+
+.container-sobre {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    color: white;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    line-height: 1.5;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+.card * {
+    position: relative;
+}
+
+.card p {
+    text-align: justify;
+}
+
+.card h1, .card h2 {
+    margin-bottom: 10px;
+}
+
+/* Seções com Background Dinâmico */
+section[class$="-bg"] {
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+}
+
+section[class$="-bg"]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+}
+
+section[class$="-bg"] * {
+    position: relative;
+}
+
+/* ==========================================================================
+   5. MAPEAMENTO DE IMAGENS
+   ========================================================================== */
+
+.sobre { background-image: url("images/sobre.png"); }
+.hobbies { background-image: url("images/hobbies.png"); }
+.profissional { background-image: url("images/profissional.png"); }
+.formacao-bg { background-image: url("images/formacao.jpg"); }
+.cursos-bg { background-image: url("images/cursos.jpeg"); }
+.idiomas-bg { background-image: url("images/idiomas.jpg"); }
+.portfolio-bg { background-image: url("images/portfolio.jpg"); }
+.projeto-bg { background-image: url("images/projeto.jpg"); }
+.experiencia-bg { background-image: url("images/experiencia.jpg"); }
+
+/* ==========================================================================
+   6. RESPONSIVIDADE (MEDIA QUERIES)
+   ========================================================================== */
+
+/* Tablets e dispositivos médios */
+@media (max-width: 800px) {
+    .container-sobre {
+        flex-direction: column;
+    }
+}
+
+/* Celulares e dispositivos pequenos */
+@media (max-width: 600px) {
+    .menu ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu li {
+        margin: 10px 0;
+    }
+
+    main {
+        padding: 10px;
+    }
+}

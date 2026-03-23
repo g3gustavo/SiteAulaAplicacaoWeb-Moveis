@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Metadados para renderização correta e responsividade -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    
+    <!-- Importação de Estilos e Fontes do Google -->
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Cabeçalho Principal e Menu de Navegação -->
+<header>
+    <nav class="menu">
+        <ul>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <!-- Classe 'ativo' indica a página atual para o usuário -->
+            <li><a href="portfolio.html" class="ativo">Portfólio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <!-- Botão controlado via JavaScript para alternar o modo Dark/Light -->
+        <button id="temaBtn">Tema</button>
+    </nav>
+</header>  
+
+<!-- Área de conteúdo principal -->
+<main>
+
+    <!-- Seção de introdução do Portfólio -->
+    <section class="portfolio-bg">
+        <h2>Portfólio</h2>
+        <p>Abaixo estão alguns trabalhos e projetos desenvolvidos ao longo dos meus estudos e experiência profissional.</p>
+    </section>
+
+    <!-- Seção de destaque de Projeto Acadêmico -->
+    <section class="projeto-bg">
+        <h2>Projeto Acadêmico</h2>
+        <p>Desenvolvimento de uma página web como atividade prática da faculdade, utilizando HTML, CSS e JavaScript.</p>
+        <p>
+            <!-- Link externo que abre em uma nova aba -->
+            <a href="https://g3gustavo.github.io/AtividadePratica/" target="_blank">
+                >>Acessar projeto<<
+            </a>
+        </p>
+    </section>
+
+    <!-- Seção de Experiência Técnica -->
+    <section class="experiencia-bg">
+        <h2>Experiência prática</h2>
+        <p>Ao longo da minha carreira, desenvolvi diversos projetos na área de automação industrial, incluindo:</p>
+        <ul>
+            <li>Projetos com CLPs (Siemens, Fanuc, Mitsubishi, Koyo)</li>
+            <li>Projetos com IHMs (Siemens)</li>
+            <li>Implementação de soluções em Indústria 4.0</li>
+            <li>Retrofit em máquinas CNC (Tornos e Centros de Usinagem)</li>
+        </ul>
+    </section>
+
+</main>
+
+<!-- Rodapé da página -->
+<footer>
+    <p>© 2026 - Gustavo Ermelino</p>
+</footer>
+
+<!-- Carregamento do JavaScript (Interatividade e Tema) -->
+<script src="script.js"></script>
+
+</body>
+</html>

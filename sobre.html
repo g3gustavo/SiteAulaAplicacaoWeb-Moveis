@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Configurações de exibição e codificação de caracteres -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mim</title>
+    
+    <!-- Link para o arquivo de estilos unificado e fontes externas -->
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Cabeçalho fixo com menu de navegação -->
+<header>
+    <nav class="menu">
+        <ul>
+            <!-- Link 'ativo' destaca que o usuário está na seção biográfica -->
+            <li><a href="sobre.html" class="ativo">Sobre</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <li><a href="portfolio.html">Portfólio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <!-- Botão de ID 'temaBtn' para alternância via JavaScript -->
+        <button id="temaBtn">Tema</button>
+    </nav>
+</header>  
+
+<!-- Área principal de conteúdo -->
+<main>
+
+    <!-- Container Flexbox que agrupa os cartões de informação lateralmente ou em coluna -->
+    <div class="container-sobre">
+
+        <!-- Cartão 1: Perfil Pessoal e Histórico (Usa classes 'card' e 'sobre' para o BG) -->
+        <section class="card sobre">
+            <h2>Sobre mim</h2>
+            <p>Meu nome é Gustavo Vieira Ermelino, tenho 39 anos, sou casado e pai de um filho. Moro em Curitiba, cidade onde nasci. Sou formado em Física pela UFPR e atuo há mais de 20 anos na área de manutenção industrial, com foco em automação e Indústria 4.0.</p>
+
+            <p>Atualmente trabalho com automação de processos industriais, desenvolvimento de soluções em IoT e manutenção preditiva, principalmente aplicadas a máquinas CNC. Tenho experiência com CLPs Siemens, Fanuc, Mitsubishi e outros, além de atuar em melhorias, análise de falhas e desenvolvimento de projetos industriais.</p>
+
+            <p>Tenho grande interesse por tecnologia e programação, já tendo realizado cursos em Python, C# e outras linguagens. Atualmente, estou cursando Engenharia de Software pela Uninter e continuo buscando evolução constante na área.</p>
+
+            <p>Também me dedico ao aprendizado do inglês, com aulas regulares e prática diária por meio de leitura e escuta de conteúdos no idioma.</p>
+        </section>
+
+        <!-- Cartão 2: Interesses Pessoais e Atividades (Usa classe 'hobbies' para o BG) -->
+        <section class="card hobbies">
+            <h2>Hobbies</h2>
+            <p>Nas horas livres, gosto de tocar guitarra e praticar exercícios físicos — atualmente faço pilates três vezes por semana. Tenho interesse por café e já realizei cursos na área, além de também ter feito curso de produção de cerveja.</p>
+
+            <p>Outro hobby que gosto bastante é viajar de carro. Já realizei quatro road trips de aproximadamente 15 dias cada, sendo duas no Brasil e duas internacionais, passando por países como Chile e Argentina.</p>
+
+            <p>Além disso, gosto de cozinhar, experimentar novas receitas e estudar programação.</p>
+        </section>
+
+        <!-- Cartão 3: Resumo Profissional (Usa classe 'profissional' para o BG) -->
+        <section class="card profissional">
+            <h2>Informações profissionais</h2>
+            <p>Sou técnico em Eletrotécnica pelo SENAI, licenciado em Física pela UFPR e possuo pós-graduação em Engenharia de Manutenção. Atualmente, curso Engenharia de Software pela Uninter.</p>
+
+            <p>Tenho experiência em empresas multinacionais, atuando com manutenção e automação industrial, desenvolvimento de projetos, retrofitting de máquinas CNC e aplicação de tecnologias voltadas à Indústria 4.0.</p>
+        </section>
+
+    </div> <!-- Fim do container-sobre -->
+
+</main>
+
+<!-- Rodapé padrão do site -->
+<footer>
+    <p>© 2026 - Gustavo Ermelino</p>
+</footer>
+
+<!-- Importação do arquivo script.js para controle do tema (Dark/Light) -->
+<script src="script.js"></script>
+
+</body>
+</html>
